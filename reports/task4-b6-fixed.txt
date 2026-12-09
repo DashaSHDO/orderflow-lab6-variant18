@@ -1,0 +1,9 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб 6\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб 6\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Application.Tests -> D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll
+Test run for D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     1, Skipped:     0, Total:     1, Duration: 21 ms - OrderFlow.Application.Tests.dll (net10.0)

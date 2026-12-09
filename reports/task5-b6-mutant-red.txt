@@ -1,0 +1,23 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  OrderFlow.Domain -> D:\Тестування\лаб 6\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Application -> D:\Тестування\лаб 6\DariaShkilniukV18\src\OrderFlow.Application\bin\Release\net10.0\OrderFlow.Application.dll
+  OrderFlow.Application.Tests -> D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll
+Test run for D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Application.Tests\bin\Release\net10.0\OrderFlow.Application.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.98]     OrderFlow.Application.Tests.OrderServiceTests.Paying_a_later_order_with_the_code_applies_only_the_volume_discount [FAIL]
+  Failed OrderFlow.Application.Tests.OrderServiceTests.Paying_a_later_order_with_the_code_applies_only_the_volume_discount [596 ms]
+  Error Message:
+   Expected later.Invoice!.Discount to be 149.70M, but found 224.55M (difference of 74.85).
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Numeric.NumericAssertions`2.Be(T expected, String because, Object[] becauseArgs)
+   at OrderFlow.Application.Tests.OrderServiceTests.Paying_a_later_order_with_the_code_applies_only_the_volume_discount() in D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Application.Tests\OrderServiceTests.cs:line 153
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     0, Skipped:     0, Total:     1, Duration: 605 ms - OrderFlow.Application.Tests.dll (net10.0)
