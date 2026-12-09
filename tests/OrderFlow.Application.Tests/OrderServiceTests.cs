@@ -157,7 +157,7 @@ public class OrderServiceTests
 
         stapler.Stock.Should().Be(38);
         _email.Verify(e => e.SendAsync("bob@example.com", "Order OF-20260310-09300042 confirmed",
-            "Dear Bob Melnyk, your order OF-20260310-09300042 has been placed. The amount due is 90.96.",
+            $"Dear Bob Melnyk, your order OF-20260310-09300042 has been placed. The amount due is {90.96m:0.00}.",
             It.IsAny<CancellationToken>()), Times.Once);
     }
 

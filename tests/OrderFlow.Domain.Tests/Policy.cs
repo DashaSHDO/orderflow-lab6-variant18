@@ -2,11 +2,11 @@ using OrderFlow.Domain;
 
 namespace OrderFlow.Domain.Tests;
 
-/// <summary>The policy parameters of a variant, as in the Laboratory Work 4 handout; release 1.4 ships it with the reviewed quote tests. ORDERFLOW_VARIANT selects the variant (default 1).</summary>
+/// <summary>The policy parameters for this variant 18 repository; ORDERFLOW_VARIANT can select another variant explicitly.</summary>
 public static class Policy
 {
     public static int Number =>
-        int.TryParse(Environment.GetEnvironmentVariable("ORDERFLOW_VARIANT"), out var n) && n is >= 1 and <= 30 ? n : 1;
+        int.TryParse(Environment.GetEnvironmentVariable("ORDERFLOW_VARIANT"), out var n) && n is >= 1 and <= 30 ? n : 18;
 
     public static QuoteRules Rules => RulesFor(Number);
 

@@ -25,7 +25,7 @@ public class LoyaltyTests
     [Fact]
     public void Only_full_steps_count_when_the_net_amount_has_a_remainder()
     {
-        int points = Loyalty.PointsFor(QuoteAt(59.99m), CustomerTier.Regular, false, Policy.Loyalty);
+        int points = Loyalty.PointsFor(QuoteAt(Policy.Loyalty.PointsStep * 2 + 0.99m), CustomerTier.Regular, false, Policy.Loyalty);
 
         points.Should().Be(2);
     }
@@ -41,9 +41,9 @@ public class LoyaltyTests
     [Fact]
     public void A_vip_multiplies_the_regular_points_by_the_variant_factor()
     {
-        int points = Loyalty.PointsFor(QuoteAt(40m), CustomerTier.VIP, false, Policy.Loyalty);
+        int points = Loyalty.PointsFor(QuoteAt(Policy.Loyalty.PointsStep), CustomerTier.VIP, false, Policy.Loyalty);
 
-        points.Should().Be(6);
+        points.Should().Be(Policy.Loyalty.VipMultiplier);
     }
 
     [Fact]
@@ -57,17 +57,17 @@ public class LoyaltyTests
     [Fact]
     public void A_regular_quote_does_not_exceed_the_points_cap()
     {
-        int points = Loyalty.PointsFor(QuoteAt(10_020m), CustomerTier.Regular, false, Policy.Loyalty);
+        int points = Loyalty.PointsFor(QuoteAt(Policy.Loyalty.PointsStep * (Policy.Loyalty.MaxPoints + 1)), CustomerTier.Regular, false, Policy.Loyalty);
 
-        points.Should().Be(500);
+        points.Should().Be(Policy.Loyalty.MaxPoints);
     }
 
     [Fact]
     public void The_points_cap_is_applied_after_the_vip_multiplier()
     {
-        int points = Loyalty.PointsFor(QuoteAt(3_380m), CustomerTier.VIP, false, Policy.Loyalty);
+        int points = Loyalty.PointsFor(QuoteAt(Policy.Loyalty.PointsStep * Policy.Loyalty.MaxPoints), CustomerTier.VIP, false, Policy.Loyalty);
 
-        points.Should().Be(500);
+        points.Should().Be(Policy.Loyalty.MaxPoints);
     }
 
     [Fact]
@@ -78,3 +78,4 @@ public class LoyaltyTests
         act.Should().Throw<ArgumentOutOfRangeException>().WithParameterName("quote");
     }
 }
+

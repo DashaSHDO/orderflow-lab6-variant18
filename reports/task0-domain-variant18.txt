@@ -1,0 +1,51 @@
+  OrderFlow.Domain -> D:\Тестування\лаб 6\DariaShkilniukV18\src\OrderFlow.Domain\bin\Release\net10.0\OrderFlow.Domain.dll
+  OrderFlow.Domain.Tests -> D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\bin\Release\net10.0\OrderFlow.Domain.Tests.dll
+Test run for D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\bin\Release\net10.0\OrderFlow.Domain.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.23]     OrderFlow.Domain.Tests.LoyaltyTests.A_vip_multiplies_the_regular_points_by_the_variant_factor [FAIL]
+[xUnit.net 00:00:00.23]     OrderFlow.Domain.Tests.LoyaltyTests.The_points_cap_is_applied_after_the_vip_multiplier [FAIL]
+[xUnit.net 00:00:00.24]     OrderFlow.Domain.Tests.LoyaltyTests.A_regular_quote_does_not_exceed_the_points_cap [FAIL]
+  Failed OrderFlow.Domain.Tests.LoyaltyTests.A_vip_multiplies_the_regular_points_by_the_variant_factor [49 ms]
+  Error Message:
+   Expected points to be 6, but found 3.
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Numeric.NumericAssertions`2.Be(T expected, String because, Object[] becauseArgs)
+   at OrderFlow.Domain.Tests.LoyaltyTests.A_vip_multiplies_the_regular_points_by_the_variant_factor() in D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\LoyaltyTests.cs:line 46
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed OrderFlow.Domain.Tests.LoyaltyTests.The_points_cap_is_applied_after_the_vip_multiplier [1 ms]
+  Error Message:
+   Expected points to be 500, but found 405 (difference of -95).
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Numeric.NumericAssertions`2.Be(T expected, String because, Object[] becauseArgs)
+   at OrderFlow.Domain.Tests.LoyaltyTests.The_points_cap_is_applied_after_the_vip_multiplier() in D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\LoyaltyTests.cs:line 70
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+  Failed OrderFlow.Domain.Tests.LoyaltyTests.A_regular_quote_does_not_exceed_the_points_cap [< 1 ms]
+  Error Message:
+   Expected points to be 500, but found 400 (difference of -100).
+  Stack Trace:
+     at FluentAssertions.Execution.LateBoundTestFramework.Throw(String message)
+   at FluentAssertions.Execution.TestFrameworkProvider.Throw(String message)
+   at FluentAssertions.Execution.DefaultAssertionStrategy.HandleFailure(String message)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(Func`1 failReasonFunc)
+   at FluentAssertions.Execution.AssertionScope.FailWith(String message, Object[] args)
+   at FluentAssertions.Numeric.NumericAssertions`2.Be(T expected, String because, Object[] becauseArgs)
+   at OrderFlow.Domain.Tests.LoyaltyTests.A_regular_quote_does_not_exceed_the_points_cap() in D:\Тестування\лаб 6\DariaShkilniukV18\tests\OrderFlow.Domain.Tests\LoyaltyTests.cs:line 62
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+Failed!  - Failed:     3, Passed:   137, Skipped:     0, Total:   140, Duration: 63 ms - OrderFlow.Domain.Tests.dll (net10.0)
