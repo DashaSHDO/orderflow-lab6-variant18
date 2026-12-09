@@ -1,0 +1,12 @@
+Лабораторна 5, ручний запуск OrderFlow (2 грудня 2026)
+
+Команда:
+$env:ORDERFLOW_VARIANT='2'; dotnet run --project src/OrderFlow.Api --no-launch-profile -- --urls http://localhost:5000
+
+POST /api/auth/login як bob/bob -> HTTP 200.
+POST /api/quote з productId=6, quantity=0 -> HTTP 400
+{"error":"The quantity of Stapler must be between 1 and 100."}
+
+POST /api/auth/login як manager/manager -> HTTP 200.
+GET /Log -> HTTP 200; сторінка Request log · OrderFlow.
+Рядок у відображеному журналі: id=3; bob; POST /api/quote; status=400; 46 ms.
